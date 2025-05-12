@@ -1,0 +1,118 @@
+.container {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.content {
+  position: relative;
+}
+
+/* Balloon styles */
+.balloonContainer {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.balloon {
+  position: absolute;
+  width: 4rem;
+  height: 5rem;
+  border-radius: 9999px;
+  animation: float 4s ease-out forwards;
+}
+
+.balloon::before {
+  content: "";
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.balloonRed {
+  background-color: #ef4444;
+}
+
+.balloonBlue {
+  background-color: #3b82f6;
+}
+
+.balloonYellow {
+  background-color: #eab308;
+}
+
+/* Message card styles */
+.messageCard {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+.title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #13005a;
+  animation: bounce 1s infinite;
+}
+
+.message {
+  color: #4b5563;
+  font-size: 1.25rem;
+}
+
+.button {
+  margin-top: 1.5rem;
+  padding: 0.5rem 1.5rem;
+  background-color: #13005a;
+  color: white;
+  border-radius: 9999px;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #7e22ce;
+}
+
+/* Animations */
+@keyframes float {
+  0% {
+    transform: translateY(100vh);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(-25%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}

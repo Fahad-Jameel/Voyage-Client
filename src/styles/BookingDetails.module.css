@@ -1,0 +1,139 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.bookingSummary {
+  background: var(--background-secondary);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  height: fit-content;
+  position: sticky;
+  top: 80px;
+}
+
+.summaryDetails {
+  margin-top: 1rem;
+}
+
+.route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.arrow {
+  color: var(--accent-primary);
+  font-size: 1.5rem;
+}
+
+.details {
+  border-top: 1px solid var(--background-tertiary);
+  border-bottom: 1px solid var(--background-tertiary);
+  padding: 1rem 0;
+  margin-bottom: 1rem;
+}
+
+.detail {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.detail span {
+  color: var(--text-secondary);
+}
+
+.price {
+  text-align: right;
+}
+
+.price span {
+  color: var(--text-secondary);
+}
+
+.price h2 {
+  color: var(--accent-primary);
+}
+
+.passengerForm {
+  background: var(--background-secondary);
+  padding: 1.5rem;
+  border-radius: 1rem;
+}
+
+.passengerCard {
+  background: var(--background-tertiary);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formGroup label {
+  color: var(--text-secondary);
+}
+
+.formGroup input {
+  padding: 0.75rem;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-tertiary);
+  border-radius: 0.5rem;
+  color: var(--text-primary);
+}
+
+.addButton {
+  background: transparent;
+  border: 1px solid var(--accent-primary);
+  color: var(--accent-primary);
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.continueButton {
+  background: var(--accent-primary);
+  border: none;
+  color: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  width: 100%;
+}
+
+.continueButton:hover {
+  background: var(--accent-secondary);
+}
+
+@media (max-width: 968px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .bookingSummary {
+    position: static;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,536 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #13005a 0%, #00337c 100%);
+}
+
+.navContainer {
+  padding: 1rem;
+}
+
+.navContent {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navSelect {
+  background: transparent;
+  border: none;
+  color: #13005a;
+  cursor: pointer;
+}
+
+.loginButton {
+  padding: 0.5rem 1rem;
+  color: #13005a;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.loginButton:hover {
+  background-color: #13005a;
+  color: white;
+}
+
+.signupButton {
+  padding: 0.5rem 1rem;
+  background-color: #13005a;
+  color: white;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.signupButton:hover {
+  background-color: white;
+  color: #13005a;
+}
+
+.heroSection {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.heroContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 3rem;
+}
+
+.heroText {
+  max-width: 42rem;
+}
+
+.heroTitle {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.underline {
+  position: relative;
+  display: inline-block;
+}
+
+.underline::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #ff6b6b;
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: underlineAnimation 1s forwards;
+}
+
+@keyframes underlineAnimation {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.heroDescription {
+  color: white;
+  margin: 0.5rem 0rem;
+}
+
+.avatarGroup {
+  display: flex;
+  margin-right: 0.5rem;
+}
+
+.avatar {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: 2px solid white;
+  background-color: #d1d5db;
+  margin-left: -0.5rem;
+}
+
+.avatar:first-child {
+  margin-left: 0;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.inputLabel {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+}
+
+.input {
+  margin-left: 0.5rem;
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+.searchContainer {
+  background: white;
+  border-radius: 0.5rem;
+  padding: 2.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 5rem;
+  position: relative; /* Add this */
+}
+
+.searchForm {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  position: relative;
+}
+
+.inputGroup {
+  position: relative;
+}
+
+.transportToggle {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.transportButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  transition: all 0.3s;
+  color: #13005a;
+  background: transparent;
+  border: 2px solid #13005a;
+  cursor: pointer;
+}
+
+.transportButton.active {
+  background: #13005a;
+  color: white;
+}
+
+.roundTripToggle {
+  margin-bottom: 1.5rem;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  color: #13005a;
+}
+
+.checkbox input {
+  display: none;
+}
+
+.checkmark {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #13005a;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: all 0.2s;
+}
+
+.checkbox input:checked + .checkmark {
+  background: #13005a;
+}
+
+.searchForm {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  position: relative;
+}
+
+.inputGroup {
+  position: relative;
+}
+
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 0.5rem;
+  z-index: 10;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.suggestionItem {
+  display: flex;
+  padding: 0.75rem;
+  gap: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.suggestionItem:hover {
+  background-color: rgba(19, 0, 90, 0.1);
+}
+
+.cityCode {
+  font-weight: bold;
+  color: #13005a;
+}
+
+.cityDetails {
+  flex: 1;
+}
+
+.airportName {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* Remove the duplicate .calendar class and keep this version */
+.calendar {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 1rem;
+  width: 300px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.calendarOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+/* .calendarHeader {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #13005a;
+} */
+
+.calendarGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+
+.calendarDay {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #6b7280;
+  padding: 0.5rem;
+}
+
+.calendarDate {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.25rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.calendarDate:hover {
+  background: rgba(19, 0, 90, 0.1);
+}
+
+.calendarDate.selected {
+  background: #13005a;
+  color: white;
+}
+
+.calendarDate:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.searchButtonContainer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+}
+
+.searchButton {
+  padding: 0.75rem 2rem;
+  background-color: #13005a;
+  color: white;
+  border-radius: 0.5rem;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.searchButton:hover {
+  background-color: #00337c;
+  transform: translate(4px) scale(1.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.tourSection {
+  margin-bottom: 3rem;
+}
+
+.sectionTitle {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.sectionDescription {
+  text-align: center;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+.dateInputs {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.dateInput {
+  flex: 1;
+  min-width: 200px;
+}
+
+.calendarNav {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  color: #13005a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+  border-radius: 0.25rem;
+}
+
+.calendarNav:hover {
+  background-color: rgba(19, 0, 90, 0.1);
+}
+
+.calendarHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #f3f4f6;
+}
+
+.searchForm {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .searchForm {
+    grid-template-columns: 1fr;
+  }
+
+  .dateInputs {
+    flex-direction: column;
+  }
+
+  .calendar {
+    width: 90%;
+    max-width: 300px;
+  }
+}
+
+.tourTypes {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.tourTypeButton {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s;
+}
+
+.tourTypeButton:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+.tourTypeButton.active {
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tourIcon {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.tourName {
+  color: #13005a;
+}
+
+.tourGallery {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 1rem;
+  scrollbar-width: none;
+}
+
+.tourGallery::-webkit-scrollbar {
+  display: none;
+}
+
+.tourImage {
+  flex-shrink: 0;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.tourImage:hover {
+  transform: scale(1.02);
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slideIn {
+  animation: slideIn 0.5s ease-out forwards;
+}
